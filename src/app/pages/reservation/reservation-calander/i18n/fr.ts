@@ -1,0 +1,40 @@
+export const reservationCalanderFrenshVersion = {
+  title: "Calendrier de réservation pour les salles de réunion.",
+  emptyReservation: "Aucun événement disponible",
+  modal: {
+    addTitle: "Réserver une salle de réunion",
+    editTitle: "Modifier la réservation",
+    description: "Description",
+    labelStartTime: "Date de début",
+    labelEndTime: "Date de fin",
+    room: "Salle de réunion",
+    cancel: "Annuler",
+    delete: "Supprimer",
+    save: "Enregistrer",
+  },
+  calendar: {
+    today: "Aujourd'hui",
+    previous: "Précédent",
+    next: "Suivant",
+    month: "Mois",
+    week: "Semaine",
+    day: "Jour",
+    agenda: "Agenda",
+    date: "Date",
+    time: "Heure",
+    event: "Événement",
+    noEventsInRange: "Aucun événement dans cette période.",
+    more: "plus",
+  },
+  modalDelete: {
+    title: "Supprimer cette réservation",
+    description: "Êtes-vous sûr de vouloir supprimer cette réservation ?",
+  },
+  alert: {
+    successAdd: "Réservation ajoutée avec succès",
+    successEdit: "Réservation modifiée avec succès",
+    successDelete:
+      "La suppression de la réservation a été réalisée avec succès.",
+    error: "Essayez-le une fois, peut-être que quelque chose ne va pas",
+  },
+};

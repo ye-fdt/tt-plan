@@ -1,0 +1,72 @@
+{
+  "version-1.0.0/docs": [
+    {
+      "collapsed": true,
+      "type": "category",
+      "label": "Démarrer",
+      "items": [
+        {
+          "type": "doc",
+          "id": "version-1.0.0/setup"
+        }
+      ]
+    },
+    {
+      "collapsed": true,
+      "type": "category",
+      "label": "Architecture",
+      "items": [
+        {
+          "type": "doc",
+          "id": "version-1.0.0/architecture-template/architecture"
+        },
+        {
+          "type": "doc",
+          "id": "version-1.0.0/architecture-template/best-practices"
+        },
+        {
+          "type": "doc",
+          "id": "version-1.0.0/architecture-template/redux"
+        },
+        {
+          "type": "doc",
+          "id": "version-1.0.0/architecture-template/feature-example"
+        }
+      ]
+    },
+    {
+      "collapsed": true,
+      "type": "category",
+      "label": "Tests",
+      "items": [
+        {
+          "type": "doc",
+          "id": "version-1.0.0/tests/strategies"
+        },
+        {
+          "type": "doc",
+          "id": "version-1.0.0/tests/unit"
+        },
+        {
+          "type": "doc",
+          "id": "version-1.0.0/tests/integration"
+        },
+        {
+          "type": "doc",
+          "id": "version-1.0.0/tests/e2e"
+        }
+      ]
+    },
+    {
+      "collapsed": true,
+      "type": "category",
+      "label": "Migration_typescript",
+      "items": [
+        {
+          "type": "doc",
+          "id": "version-1.0.0/migration-js-ts/rules"
+        }
+      ]
+    }
+  ]
+}

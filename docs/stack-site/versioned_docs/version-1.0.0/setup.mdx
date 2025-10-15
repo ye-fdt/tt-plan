@@ -1,0 +1,93 @@
+---
+id: setup
+title: Installation
+---
+
+import Tabs from '@theme/Tabs'
+import TabItem from '@theme/TabItem'
+
+## Prérequis
+
+Avant de commencer le développement d'une application React JS, il faut installer une version de node supérieur
+ou égal à 14.0.0.
+
+<Tabs
+  groupId="setup"
+  defaultValue="ubuntu"
+  values={[
+    { label: "Ubuntu", value: "ubuntu" },
+    { label: "Windows", value: "windows" },
+  ]}
+>
+  <TabItem value="ubuntu">
+
+Pour obtenir cette version, vous pouvez utiliser le gestionnaire de package apt. Actualisez votre index de package local en tapant :
+
+     sudo apt update
+
+Installez Node.js à partir des référentiels :
+
+     sudo apt install nodejs
+
+Pour vérifier quelle version de Node.js vous avez installé, tapez :
+
+     nodejs -v
+
+  </TabItem>
+  <TabItem value="windows">
+
+[Cliquez ici](https://nodejs.org/en/) pour accéder à la page d'accueil de Node.js dans un nouvel onglet. Choisissez une version stable.
+
+  </TabItem>
+</Tabs>
+
+## STACK
+
+1. Télécharger le répositories stack a partir de gitlab:
+
+
+    git clone https://gitlab.com/stacks-fdt/react-app.git
+    cd react-app
+
+2. Pour obtenir les dernières versions de nos dépendances, tapez une de ces deux commandes:
+
+<Tabs
+  groupId="install"
+  defaultValue="yarn"
+  values={[
+    { label: 'Yarn', value: 'yarn' },
+    { label: 'Npm', value: 'npm' },
+  ]}
+>
+  <TabItem value="yarn">yarn install</TabItem>
+  <TabItem value="npm">npm install</TabItem>
+</Tabs>
+
+4. Démarrer l'application
+
+<Tabs
+  groupId="start"
+  defaultValue="yarn-start"
+  values={[
+    { label: 'Yarn', value: 'yarn-start' },
+    { label: 'Npm', value: 'npm' },
+  ]}
+>
+  <TabItem value="yarn-start">yarn start</TabItem>
+  <TabItem value="npm">npm start</TabItem>
+</Tabs>
+
+:::info Information
+Parfait 💪💪 en ce moment l'application est lancée sur votre navigateur par défaut. Vous pouvez créer un nouveau compte ou s'authentifier avec les informations de connexion suivantes.
+
+->username: admin
+
+->password: 12345678
+:::
+
+## Redux DevTools
+
+Redux DevTools pour le débogage des changements d'état de l'application. Pour tester l'application avec Redux DevTools, il suffit d'installer [l'extension redux DevTools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=fr).
+Cette extension fournit des power-ups pour votre flux de travail de développement Redux.
+
+Super 💪💪💪 Vous pouvez maintenant voir l'exécution de vos actions.💪💪💪

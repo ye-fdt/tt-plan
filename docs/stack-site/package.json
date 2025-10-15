@@ -1,0 +1,31 @@
+{
+  "name": "stack-site",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "NODE_OPTIONS=--openssl-legacy-provider docusaurus start",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider  docusaurus build",
+    "swizzle": "docusaurus swizzle",
+    "deploy": "docusaurus deploy",
+    "docversion": "docusaurus docs:version 1.0.0"
+  },
+  "dependencies": {
+    "@docusaurus/core": "^2.0.0-alpha.56",
+    "@docusaurus/preset-classic": "^2.0.0-alpha.56",
+    "classnames": "^2.2.6",
+    "react": "^16.8.4",
+    "react-dom": "^16.8.4"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

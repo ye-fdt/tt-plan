@@ -1,0 +1,22 @@
+module.exports = {
+  docs:{
+      Démarrer:[
+         "setup"
+      ],     
+      Architecture:[
+         "architecture-template/architecture",
+         "architecture-template/best-practices",
+         "architecture-template/redux",
+         "architecture-template/feature-example",
+      ],
+      Tests:[
+         "tests/strategies",
+         "tests/unit",
+         "tests/integration",
+         "tests/e2e"
+      ],
+      Migration_typescript:[
+         "migration-js-ts/rules",
+      ]
+   },
+};

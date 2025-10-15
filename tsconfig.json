@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "jsx": "react",
+    "esModuleInterop": true,
+    "baseUrl": "src",
+    "paths": {
+      "@fuse/*": ["./src/@fuse/*"],
+      "@history*": ["./src/@history"],
+      "@lodash": ["./src/@lodash"],
+      "@mock-api": ["./src/@mock-api"],
+      "app/config/*": ["src/app/configs/*"]
+    }
+  }
+}

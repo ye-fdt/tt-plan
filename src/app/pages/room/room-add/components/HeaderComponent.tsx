@@ -1,0 +1,24 @@
+import React from "react";
+
+/**
+ * Header Component
+ *
+ * @param {Props} props
+ * @returns {JSX.Element}
+ */
+const HeaderAddComponent = (): JSX.Element => {
+  /**
+   * Return JSX content
+   */
+  return (
+    <div
+      className="p-24 flex flex-1 flex-col items-center justify-center md:flex-row md:items-end"
+      style={{
+        backgroundColor: "#111827",
+      }}
+    >
+      <div className="flex flex-1 flex-col items-center justify-center md:flex-row md:items-center md:justify-start"></div>
+    </div>
+  );
+};
+export default HeaderAddComponent;

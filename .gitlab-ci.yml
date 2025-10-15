@@ -1,0 +1,4 @@
+include:
+  - project: "si/infrastructure/ci-config"
+    file:
+      - 'team/.gitlab-ci-front.yaml'
